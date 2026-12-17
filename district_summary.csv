@@ -1,0 +1,13 @@
+district,listings,median_availability,entire_home_share,professional_share,median_reviews,priced_listings,median_price,p90_price
+Mitte,2771,148.0,71.2,31.4,16.0,1948,146.0,339.0
+Pankow,1877,141.0,76.3,19.4,18.0,1198,146.0,319.0
+Friedrichshain-Kreuzberg,2521,111.0,65.9,25.1,14.0,1559,132.0,297.0
+Lichtenberg,378,97.0,67.5,18.5,15.5,232,124.0,274.0
+Charlottenburg-Wilm.,1421,188.0,66.2,33.0,10.0,1053,120.0,291.0
+Neukölln,1276,35.0,59.2,14.1,9.0,648,115.0,259.0
+Spandau,129,236.0,60.5,15.5,12.0,114,114.0,361.0
+Treptow - Köpenick,557,196.0,74.1,12.6,10.0,377,111.0,254.0
+Tempelhof - Schöneberg,823,120.0,66.3,23.2,16.0,544,106.0,295.0
+Marzahn - Hellersdorf,108,221.5,66.7,3.7,13.5,85,102.0,223.0
+Steglitz - Zehlendorf,339,211.0,67.0,13.0,7.0,242,99.0,235.0
+Reinickendorf,176,248.0,52.3,11.4,7.0,130,86.0,154.0
