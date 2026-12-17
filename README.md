@@ -30,3 +30,5 @@ python src/analyse.py       # writes charts/*.png, FINDINGS.md and district_summ
 ```
 
 **Files.** `src/fetch_data.py` the download, `src/analyse.py` the analysis, `src/00_inspect.py` and `src/01_price_check.py` the two inspection scripts that decided how the price cap should be set, `charts/` the four figures, `FINDINGS.md` the generated findings, `district_summary.csv` the district table, `EXPLAINER.ar.md` a short Arabic walkthrough for talking about this in an interview.
+
+**Arabic walkthrough:** [`EXPLAINER.ar.md`](EXPLAINER.ar.md) - the same project explained in Arabic, with the three questions an interviewer asks (what was the question, what I did, what I would do differently) and my answers to each.
